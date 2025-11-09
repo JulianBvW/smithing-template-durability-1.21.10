@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "smithing-template-durability",
+	"version": "${version}",
+	"name": "Smithing Template Durability",
+	"description": "Adds durability to the Smithing Templates that degrades differently based on the armor material!",
+	"authors": [
+		"bySmily"
+	],
+	"contact": {
+		"homepage": "https://github.com/JulianBvW/",
+		"sources": "https://github.com/JulianBvW/smithing-template-durability-1.21.10"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/smithing-template-durability/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"bysmily.smithingtemplatedurability.SmithingTemplateDurability"
+		]
+	},
+	"mixins": [
+		"smithing-template-durability.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
